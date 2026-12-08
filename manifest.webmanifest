@@ -28,5 +28,20 @@
    "type": "image/png",
    "purpose": "maskable"
   }
+ ],
+ "shortcuts": [
+  {
+   "name": "Flash cards",
+   "short_name": "Flash cards",
+   "description": "Open your flash cards",
+   "url": "./#flash",
+   "icons": [
+    {
+     "src": "icons/shortcut-flash-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
  ]
 }
